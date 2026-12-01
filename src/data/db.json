@@ -1,27 +1,27 @@
 {
   "site": {
     "name": "Krispi",
-    "tagline": "Crispy, juicy and made fresh — ready for takeaway.",
+    "tagline": "Crispy, juicy and made fresh - ready for takeaway.",
     "phone": {
       "display": "+94 76 090 0519",
       "href": "tel:+94760900519"
     },
-    "email": "hello@krispy.lk",
+    "email": "noshikaganguli@gmail.com",
     "address": {
       "short": "152 Thalgasmote, Veyangoda",
       "full": "152 Thalgasmote, Veyangoda, Sri Lanka"
     },
     "hours": [
       {
-        "days": "Mon–Fri",
-        "time": "6pm – 11pm"
+        "days": "Mon-Fri",
+        "time": "6pm - 11pm"
       },
       {
-        "days": "Sat–Sun",
-        "time": "6pm – 11pm"
+        "days": "Sat-Sun",
+        "time": "6pm - 11pm"
       }
     ],
-    "footerInfo": ["Open daily · 6pm – 11pm", "Privacy policy", "Terms & conditions", "Allergen information"],
+    "footerInfo": ["Open daily · 6pm - 11pm", "Privacy policy", "Terms & conditions", "Allergen information"],
     "social": [
       {
         "id": "instagram",
@@ -61,27 +61,27 @@
   },
   "pages": {
     "home": {
-      "title": "Krispi — Crispy Chicken Takeaway",
+      "title": "Krispi - Crispy Chicken Takeaway",
       "description": "Krispi: hand-breaded crispy chicken, burgers and loaded fries. Fast takeaway, cosy dine-in.",
-      "ogTitle": "Krispi — Crispy Chicken Takeaway",
+      "ogTitle": "Krispi - Crispy Chicken Takeaway",
       "ogDescription": "Hand-breaded crispy chicken, burgers and fries made fresh for takeaway."
     },
     "menu": {
-      "title": "Menu — Krispi",
-      "description": "Crispy chicken, burgers, sides and drinks — order Krispi takeaway.",
-      "ogTitle": "Menu — Krispi",
+      "title": "Menu - Krispi",
+      "description": "Crispy chicken, burgers, sides and drinks - order Krispi takeaway.",
+      "ogTitle": "Menu - Krispi",
       "ogDescription": "Crispy chicken, burgers, sides and drinks for takeaway."
     },
     "about": {
-      "title": "About — Krispi",
+      "title": "About - Krispi",
       "description": "The story behind Krispi, Colombo's favourite crispy takeaway.",
-      "ogTitle": "About — Krispi",
+      "ogTitle": "About - Krispi",
       "ogDescription": "The story behind Krispi's crispy takeaway kitchen."
     },
     "contact": {
-      "title": "Visit Us — Krispi",
+      "title": "Visit Us - Krispi",
       "description": "Krispi address, opening hours, map, phone and directions for takeaway.",
-      "ogTitle": "Visit Us — Krispi",
+      "ogTitle": "Visit Us - Krispi",
       "ogDescription": "Find Krispi: address, hours, map and directions."
     }
   },
@@ -129,7 +129,7 @@
       "eyebrow": "Takeaway · Dine-in",
       "titleStart": "Seriously",
       "titleHighlight": "crispy",
-      "subtitle": "Hand-breaded, fried fresh and packed hot — ready when you are.",
+      "subtitle": "Hand-breaded, fried fresh and packed hot - ready when you are.",
       "primaryCtaLabel": "Order takeaway",
       "secondaryCta": {
         "label": "View menu",
@@ -148,11 +148,11 @@
         {
           "title": "Tuesday Wings",
           "text": "Buy 6 wings, get 6 free",
-          "tag": "BOGO"
+          "tag": "Rs 1,290"
         },
         {
           "title": "Lunch Combo",
-          "text": "Burger, fries & drink 11am–3pm",
+          "text": "Burger, fries & drink 11am-3pm",
           "tag": "Rs 1,690"
         }
       ]
@@ -169,7 +169,7 @@
       "image": "chef",
       "eyebrow": "Our story",
       "title": "Obsessed with the crunch",
-      "text": "Marinated overnight, hand-breaded and fried to order — never under a heat lamp. Built for fast takeaway, with a few cosy seats if you can't wait.",
+      "text": "Marinated overnight, hand-breaded and fried to order - never under a heat lamp. Built for fast takeaway, with a few cosy seats if you can't wait.",
       "link": {
         "label": "Read more →",
         "href": "/about"
@@ -186,30 +186,22 @@
       "title": "What people say",
       "items": [
         {
-          "name": "Nadeesha P.",
-          "text": "The crispiest chicken in Colombo. Ready in 10 minutes every time!"
+          "name": "Manavi Ariyarathne",
+          "text": "The seafood fried rice here is so good. Small place and reasonable price!"
         },
         {
-          "name": "Ravi K.",
-          "text": "Loaded fries are unreal. Our go-to Friday takeaway."
+          "name": "Ayeshan S.",
+          "text": "Quick service. Good food. will come back for sure"
         },
         {
-          "name": "Amaya S.",
-          "text": "Hot, fresh and perfectly packed. Love the burger."
+          "name": "Mithila Wickrama",
+          "text": "Tried the chicken and its good. Served hot and nice people"
         }
       ],
       "badges": [
         {
-          "icon": "award",
-          "label": "Best Takeaway 2025"
-        },
-        {
-          "icon": "star",
-          "label": "4.8 on Google"
-        },
-        {
           "icon": "newspaper",
-          "label": "Featured in Colombo Eats"
+          "label": "Stay tuned to see us on UBER EATS"
         }
       ]
     },
@@ -233,7 +225,7 @@
     },
     "image": "interior",
     "paragraphs": [
-      "Krispi started with one obsession: the perfect crunch. Our chicken is marinated overnight, hand-breaded and fried fresh to order — never sitting under a lamp.",
+      "Krispi started with one obsession: the perfect crunch. Our chicken is marinated overnight, hand-breaded and fried fresh to order - never sitting under a lamp.",
       "We're built for takeaway, so your food is packed hot and fast. Prefer to stay? Grab one of our seats and enjoy it right here."
     ]
   },
